@@ -1,5 +1,7 @@
 # Goofmake MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-goofmake-goofmake-mcp-2fa4da07/badge.svg)](https://www.tensorblock.co/mcp/servers/github-goofmake-goofmake-mcp-2fa4da07)
+
 Turn the people in a video into animals or any other character, from your AI agent. Goofmake keeps the scene, the movement and the original sound, and swaps the person.
 
 This is a hosted (remote) server, so there is nothing to install or run. This repository holds its public description.
