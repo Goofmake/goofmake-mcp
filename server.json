@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.goofmake/goofmake",
+  "title": "Goofmake",
+  "description": "Turn the people in a video into animals or characters. Upload, choose, render, download.",
+  "version": "1.0.0",
+  "websiteUrl": "https://goofmake.com/api",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://goofmake.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Your Goofmake API key, sent as: Bearer YOUR_KEY (make one under Account, API; paid plans from $10 a month)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
